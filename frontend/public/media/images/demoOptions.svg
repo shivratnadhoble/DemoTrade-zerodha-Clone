@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 56" width="220" height="56" role="img" aria-label="OptiLab Logo">
+  <rect x="4" y="8" width="40" height="40" rx="20" fill="#4caf50"/>
+  <path d="M14 34C18 18 30 18 34 34" fill="none" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round"/>
+  <line x1="12" y1="34" x2="36" y2="34" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="56" y="36" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700" fill="#1a1a2e">OptiLab</text>
+</svg>

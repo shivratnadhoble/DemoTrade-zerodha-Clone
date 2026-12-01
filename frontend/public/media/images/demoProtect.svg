@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 56" width="220" height="56" role="img" aria-label="ShieldCover Logo">
+  <path d="M24 8L40 15V28C40 38 33 45 24 49C15 45 8 38 8 28V15L24 8Z" fill="#0ea5e9"/>
+  <path d="M17 29L22 34L32 23" fill="none" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="56" y="36" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700" fill="#1a1a2e">ShieldCover</text>
+</svg>

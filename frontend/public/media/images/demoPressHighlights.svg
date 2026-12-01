@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 48" width="480" height="48" role="img" aria-label="Platform Highlights">
+  <rect x="4" y="8" width="108" height="32" rx="6" fill="#f1f5f9"/>
+  <text x="58" y="29" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#64748b">FINTECH DAILY</text>
+  <rect x="124" y="8" width="108" height="32" rx="6" fill="#f1f5f9"/>
+  <text x="178" y="29" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#64748b">MARKET WIRE</text>
+  <rect x="244" y="8" width="108" height="32" rx="6" fill="#f1f5f9"/>
+  <text x="298" y="29" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#64748b">TRADE JOURNAL</text>
+  <rect x="364" y="8" width="112" height="32" rx="6" fill="#f1f5f9"/>
+  <text x="420" y="29" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#64748b">EQUITY BRIEF</text>
+</svg>
