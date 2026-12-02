@@ -12,7 +12,7 @@ function HomePage() {
     return (
         <>
             <Hero />
-            <div className="container mt-5 mb-5 p-5 bg-light border rounded">
+            <div className="container mt-4 mt-md-5 mb-4 mb-md-5 p-3 p-md-5 bg-light border rounded">
                 <h2 className="text-center mb-4" style={{ fontWeight: 300 }}>Market Snapshot: Reliance Industries</h2>
                 <StockChart symbol="RELIANCE.NS" />
             </div>

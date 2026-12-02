@@ -2,16 +2,16 @@ import React from 'react';
 
 function Awards() {
     return (
-        <div className='container mt-5'>
-            <div className='row'>
-                <div className='col-6 p-5'>
-                    <img src='/media/images/largestBroker.svg' alt='Largest Broker Badge' />
+        <div className='container mt-4 mt-md-5'>
+            <div className='row align-items-center'>
+                <div className='col-12 col-lg-6 p-3 p-md-5 text-center'>
+                    <img src='/media/images/largestBroker.svg' className='img-fluid' alt='Largest Broker Badge' />
                 </div>
-                <div className='col-6 p-5 mt-5'>
+                <div className='col-12 col-lg-6 p-3 p-md-5 mt-2 mt-lg-5'>
                     <h1>Built for modern retail trading</h1>
-                    <p className='mb-5'>DemoTrade simulates full-stack order routing, portfolio tracking, and market analytics across:</p>
+                    <p className='mb-4 mb-md-5'>DemoTrade simulates full-stack order routing, portfolio tracking, and market analytics across:</p>
                     <div className='row'>
-                        <div className='col-6'>
+                        <div className='col-12 col-sm-6'>
                             <ul>
                                 <li>
                                     <p>Futures and Options</p>
@@ -24,7 +24,7 @@ function Awards() {
                                 </li>
                             </ul>
                         </div>
-                        <div className='col-6'>
+                        <div className='col-12 col-sm-6'>
                             <ul>
                                 <li>
                                     <p>Stocks &amp; IPOs</p>
@@ -38,7 +38,7 @@ function Awards() {
                             </ul>
                         </div>
                     </div>
-                    <img src='/media/images/demoPressHighlights.svg' alt='Platform Highlights' style={{ width: "90%" }} />
+                    <img src='/media/images/demoPressHighlights.svg' className='img-fluid' alt='Platform Highlights' style={{ width: "90%" }} />
                 </div>
             </div>
         </div>

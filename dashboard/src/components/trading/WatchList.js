@@ -95,7 +95,11 @@ const WatchList = () => {
                 )}
             </ul>
 
-            {filteredWatchlist.length > 0 && <DoughnutChart data={data} />}
+            {filteredWatchlist.length > 0 && (
+                <div className="watchlist-chart-wrap">
+                    <DoughnutChart data={data} />
+                </div>
+            )}
         </div>
     );
 };

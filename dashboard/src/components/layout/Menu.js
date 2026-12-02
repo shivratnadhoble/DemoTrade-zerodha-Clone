@@ -14,6 +14,7 @@ const NAV_ITEMS = [
 
 const Menu = () => {
     const [isProfileDropdownOpen, setIsProfileDropdownOpen] = useState(false);
+    const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
     const { user, logout } = useContext(GeneralContext);
     const location = useLocation();
     const profileRef = useRef(null);
@@ -26,6 +27,7 @@ const Menu = () => {
 
     useEffect(() => {
         setIsProfileDropdownOpen(false);
+        setIsMobileMenuOpen(false);
     }, [location.pathname]);
 
     useEffect(() => {
@@ -58,7 +60,19 @@ const Menu = () => {
     return (
         <div className="menu-container">
             <div className="menus">
-                <ul>
+                <button
+                    type="button"
+                    className="mobile-menu-toggle"
+                    onClick={() => setIsMobileMenuOpen((prev) => !prev)}
+                    aria-expanded={isMobileMenuOpen}
+                    aria-label="Toggle navigation menu"
+                >
+                    <span className="hamburger-line" />
+                    <span className="hamburger-line" />
+                    <span className="hamburger-line" />
+                </button>
+
+                <ul className={isMobileMenuOpen ? "nav-list open" : "nav-list"}>
                     {NAV_ITEMS.map((item) => {
                         const isActive = location.pathname === item.path;
                         return (
@@ -72,7 +86,8 @@ const Menu = () => {
                         );
                     })}
                 </ul>
-                <div ref={profileRef} className="profile-section" style={{ position: "relative", marginLeft: "20px" }}>
+
+                <div ref={profileRef} className="profile-section">
                     <button
                         type="button"
                         className="profile profile-trigger"
@@ -80,84 +95,27 @@ const Menu = () => {
                         aria-expanded={isProfileDropdownOpen}
                         aria-haspopup="true"
                     >
-                        <div
-                            className="avatar"
-                            style={{
-                                backgroundColor: "#387ed1",
-                                color: "white",
-                                borderRadius: "50%",
-                                width: "32px",
-                                height: "32px",
-                                display: "flex",
-                                alignItems: "center",
-                                justifyContent: "center",
-                                marginRight: "8px",
-                                fontSize: "0.8rem",
-                                fontWeight: "bold",
-                            }}
-                        >
+                        <div className="avatar profile-avatar-sm">
                             {userData.name.charAt(0).toUpperCase()}
                         </div>
-                        <span className="username" style={{ margin: 0, fontSize: "0.85rem", fontWeight: 500, color: "#444" }}>
-                            {userData.name}
-                        </span>
+                        <span className="username">{userData.name}</span>
                     </button>
 
                     {isProfileDropdownOpen && (
-                        <div
-                            className="profile-dropdown"
-                            role="menu"
-                            style={{
-                                position: "absolute",
-                                top: "100%",
-                                right: "0",
-                                backgroundColor: "white",
-                                boxShadow: "0 8px 30px rgba(0,0,0,0.15)",
-                                borderRadius: "12px",
-                                padding: "20px",
-                                zIndex: 2000,
-                                minWidth: "250px",
-                                marginTop: "15px",
-                                border: "1px solid #f0f0f0",
-                            }}
-                        >
+                        <div className="profile-dropdown" role="menu">
                             <div style={{ textAlign: "center", marginBottom: "15px" }}>
-                                <div
-                                    style={{
-                                        backgroundColor: "#387ed1",
-                                        color: "white",
-                                        borderRadius: "50%",
-                                        width: "50px",
-                                        height: "50px",
-                                        margin: "0 auto 10px",
-                                        display: "flex",
-                                        alignItems: "center",
-                                        justifyContent: "center",
-                                        fontSize: "1.2rem",
-                                        fontWeight: "bold",
-                                    }}
-                                >
+                                <div className="profile-avatar-lg">
                                     {userData.name.charAt(0).toUpperCase()}
                                 </div>
                                 <div style={{ fontWeight: 700, color: "#1a1a2e", fontSize: "1rem" }}>
                                     {userData.name}
                                 </div>
-                                <div style={{ fontSize: "0.85rem", color: "#666" }}>
+                                <div style={{ fontSize: "0.85rem", color: "#666", wordBreak: "break-word" }}>
                                     {userData.email}
                                 </div>
                             </div>
 
-                            <div
-                                style={{
-                                    padding: "12px 0",
-                                    borderTop: "1px solid #eee",
-                                    borderBottom: "1px solid #eee",
-                                    marginBottom: "15px",
-                                    textAlign: "center",
-                                    fontSize: "0.8rem",
-                                    color: "#888",
-                                }}
-                            >
+                            <div className="profile-meta">
                                 Member since: <span style={{ color: "#444", fontWeight: 500 }}>{userData.date}</span>
                             </div>
 

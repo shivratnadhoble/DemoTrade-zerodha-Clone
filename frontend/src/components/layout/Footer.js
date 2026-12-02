@@ -5,10 +5,10 @@ function Footer() {
     return (
         <footer style={{ backgroundColor: "rgb(250, 250, 250)" }}>
             <div className='container border-top mt-5'>
-                <div className='row mt-5'>
-                    <div className='col'>
-                        <img src='/media/images/logo.svg' style={{ width: "50%" }} alt="Demo Logo" />
-                        <p>
+                <div className='row mt-5 g-4'>
+                    <div className='col-12 col-sm-6 col-lg-3'>
+                        <img src='/media/images/logo.svg' style={{ width: "160px", maxWidth: "100%" }} alt="Demo Logo" />
+                        <p className='mt-3'>
                             &copy; 2026 DemoTrade Educational Project. Simulated trading demo only.
                         </p>
                         <div className='d-flex gap-3'>
@@ -19,7 +19,7 @@ function Footer() {
                             <i className="fa-brands fa-telegram"></i>
                         </div>
                     </div>
-                    <div className='col'>
+                    <div className='col-12 col-sm-6 col-lg-3'>
                         <p className='text-muted' style={{ fontSize: "20px" }}>Company</p>
                         <Link to="/about" className='d-block text-muted text-decoration-none mb-2'>About</Link>
                         <Link to="/product" className='d-block text-muted text-decoration-none mb-2'>Products</Link>
@@ -31,7 +31,7 @@ function Footer() {
                         <Link to="/about" className='d-block text-muted text-decoration-none'>Community impact</Link>
                     </div>
 
-                    <div className='col mb-5'>
+                    <div className='col-12 col-sm-6 col-lg-3 mb-4'>
                         <p className='text-muted' style={{ fontSize: "20px" }}>Support</p>
                         <Link to="/support" className='d-block text-muted text-decoration-none mb-3'>Contact</Link>
                         <Link to="/support" className='d-block text-muted text-decoration-none mb-3'>Support portal</Link>
@@ -40,7 +40,7 @@ function Footer() {
                         <Link to="/support" className='d-block text-muted text-decoration-none mb-3'>Downloads &amp; resources</Link>
                     </div>
 
-                    <div className='col mb-5'>
+                    <div className='col-12 col-sm-6 col-lg-3 mb-4'>
                         <p className='text-muted' style={{ fontSize: "20px" }}>Account</p>
                         <Link to="/signup" className='d-block text-muted text-decoration-none mb-2'>Open An Account</Link>
                         <Link to="/login" className='d-block text-muted text-decoration-none mb-2'>Fund Transfer</Link>

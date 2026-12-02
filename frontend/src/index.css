@@ -1,10 +1,25 @@
 @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap');
 
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
 body {
   margin: 0;
   padding: 0;
   font-family: 'Outfit', 'Inter', -apple-system, sans-serif;
   color: #444;
+  overflow-x: hidden;
+}
+
+img,
+svg,
+canvas {
+  max-width: 100%;
+  height: auto;
 }
 
 .btn-primary {
@@ -21,10 +36,27 @@ body {
 }
 
 .container {
-  max-width: 1200px !important;
+  max-width: min(94vw, 1320px) !important;
+}
+
+@media (min-width: 2200px) {
+  html {
+    font-size: 18px;
+  }
+
+  .container {
+    max-width: 1680px !important;
+  }
 }
 
 h1, h2, h3, h4, h5, h6 {
   font-weight: 700;
   color: #1a1a2e;
+}
+
+.responsive-cta-btn {
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 12px clamp(24px, 6vw, 60px) !important;
 }

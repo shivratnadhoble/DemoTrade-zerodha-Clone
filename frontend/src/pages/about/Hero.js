@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom';
 function Hero() {
     return (
         <div className="container">
-            <div className="row p-5 mt-5 mb-5">
+            <div className="row p-3 p-md-5 mt-3 mt-md-5 mb-3 mb-md-5">
                 <h1 className="fs-2 text-center">
                     We built a clean, transparent trading simulation.<br />
                     Exploring modern web architecture for capital markets.
@@ -12,10 +12,10 @@ function Hero() {
             </div>
 
             <div
-                className="row p-5 mt-5 border-top text-muted"
-                style={{ lineHeight: "1.8", fontSize: "1.2em" }}
+                className="row p-2 p-md-5 mt-3 mt-md-5 border-top text-muted"
+                style={{ lineHeight: "1.8", fontSize: "1.1em" }}
             >
-                <div className="col-6 p-5">
+                <div className="col-12 col-lg-6 p-3 p-md-5">
                     <p>
                         DemoTrade started as an engineering showcase aimed at removing
                         complexity from retail trading interfaces in terms of speed,
@@ -33,7 +33,7 @@ function Hero() {
                     </p>
                 </div>
 
-                <div className="col-6 p-5">
+                <div className="col-12 col-lg-6 p-3 p-md-5">
                     <p>
                         In addition, we include educational resources and transparent
                         brokerage breakdowns to help learners understand market mechanics.

@@ -3,8 +3,8 @@ import { Link } from 'react-router-dom';
 
 function CreateTicket() {
     const categoryStyle = {
-        padding: "20px 40px",
-        marginBottom: "30px",
+        padding: "16px 20px",
+        marginBottom: "24px",
     };
 
     const linkStyle = {

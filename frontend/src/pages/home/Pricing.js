@@ -2,9 +2,9 @@ import React from 'react';
 
 function Pricing() {
     return (
-        <div className='container'>
-            <div className='row'>
-                <div className='col-4'>
+        <div className='container py-4'>
+            <div className='row align-items-center g-4'>
+                <div className='col-12 col-lg-4'>
                     <h1 className='mb-3 fs-2'>Unbeatable pricing</h1>
 
                     <p>
@@ -19,11 +19,11 @@ function Pricing() {
                     </a>
                 </div>
 
-                <div className='col-2'></div>
+                <div className='d-none d-lg-block col-lg-2'></div>
 
-                <div className='col-6 mb-5'>
+                <div className='col-12 col-lg-6 mb-4 mb-lg-5'>
                     <div className='row text-center'>
-                        <div className='col p-3 border'>
+                        <div className='col-12 col-sm-6 p-3 border'>
                             <h1 className='mb-3'>₹0</h1>
                             <p>
                                 Free equity delivery and <br />
@@ -31,7 +31,7 @@ function Pricing() {
                             </p>
                         </div>
 
-                        <div className='col p-3 border'>
+                        <div className='col-12 col-sm-6 p-3 border'>
                             <h1 className='mb-3'>₹20</h1>
                             <p>Intraday and F&amp;O</p>
                         </div>

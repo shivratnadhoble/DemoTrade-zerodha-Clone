@@ -8,10 +8,10 @@ function Navbar() {
             style={{ backgroundColor: "#FFF" }}
         >
             <div className="container p-2">
-                <Link className="navbar-brand" to="/">
+                <Link className="navbar-brand d-flex align-items-center" to="/">
                     <img
                         src="/media/images/logo.svg"
-                        style={{ width: "25%" }}
+                        style={{ height: "28px", width: "auto", maxWidth: "180px" }}
                         alt="Demo Logo"
                     />
                 </Link>

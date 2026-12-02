@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useState } from "react";
 import { Route, Routes } from "react-router-dom";
 
 import Apps from "./Apps";
@@ -14,10 +14,24 @@ import BuyActionWindow from "../components/trading/BuyActionWindow";
 
 const Dashboard = () => {
     const { isBuyWindowOpen, selectedStockUID } = React.useContext(GeneralContext);
+    const [isWatchlistOpenMobile, setIsWatchlistOpenMobile] = useState(false);
 
     return (
         <div className="dashboard-container">
-            <WatchList />
+            <div className="mobile-watchlist-bar">
+                <button
+                    type="button"
+                    className="mobile-watchlist-toggle"
+                    onClick={() => setIsWatchlistOpenMobile((prev) => !prev)}
+                    aria-expanded={isWatchlistOpenMobile}
+                >
+                    <span>{isWatchlistOpenMobile ? "Hide Watchlist" : "Show Watchlist & Quick Trade"}</span>
+                    <span>{isWatchlistOpenMobile ? "▲" : "▼"}</span>
+                </button>
+            </div>
+            <div className={`watchlist-wrapper ${isWatchlistOpenMobile ? "mobile-open" : ""}`}>
+                <WatchList />
+            </div>
             <div className="content">
                 <Routes>
                     <Route exact path="/" element={<Summary />} />

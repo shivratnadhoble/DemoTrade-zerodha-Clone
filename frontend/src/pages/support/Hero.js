@@ -4,8 +4,8 @@ import { Link } from 'react-router-dom';
 function Hero() {
     return (
         <section className="container-fluid" style={{ backgroundColor: "#387ed1", color: "white" }}>
-            <div className="container p-5">
-                <div className="d-flex justify-content-between align-items-center mb-5" id="supportWrapper">
+            <div className="container p-3 p-md-5">
+                <div className="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-4 mb-md-5" id="supportWrapper">
                     <h4 className="fs-4">Support Portal</h4>
                     <Link to="/signup" style={{ color: "white", textDecoration: "underline" }}>Track Tickets</Link>
                 </div>
